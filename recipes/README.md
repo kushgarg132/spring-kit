@@ -2,7 +2,9 @@
 
 Working code taken from two retired apps (a voter-roll admin system and a
 per-ward volunteer app, both Spring Boot 3 + React, decommissioned
-2026-10-04). **Not compiled, not part of the kit jar.** Copy what a new
+2026-10-04). **Not compiled, not part of the kit jar.** Updated for Boot 4 (Jackson 3:
+`tools.jackson.*`, `JacksonException` is unchecked) in kit v0.2.0; apps still on Boot 3 swap back to
+`com.fasterxml.jackson.*`. Copy what a new
 app needs, then fix the `app.*` imports and the package line. A recipe
 moves into the kit proper only when a second app needs it.
 

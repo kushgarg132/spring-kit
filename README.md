@@ -1,8 +1,10 @@
 # spring-kit
 
-Shared Spring Boot 3 building blocks for kushgarg132's backends. It's a small
+Shared Spring Boot building blocks for kushgarg132's backends. It's a small
 library: only the error handler auto-registers. Everything else is a plain
 class the app builds from its own properties.
+
+**Versions:** v0.2.x targets Spring Boot 4.2 (Spring Framework 7, Security 7, Jackson 3). v0.1.x stays on Boot 3.5 for apps not yet upgraded (RoutineOS).
 
 | Class | What |
 |---|---|
@@ -26,12 +28,12 @@ class the app builds from its own properties.
 <dependency>
   <groupId>com.github.kushgarg132</groupId>
   <artifactId>spring-kit</artifactId>
-  <version>v0.1.3</version>
+  <version>v0.2.0</version>
 </dependency>
 ```
 
 Gradle: `maven { url 'https://jitpack.io' }` and
-`implementation 'com.github.kushgarg132:spring-kit:v0.1.3'`.
+`implementation 'com.github.kushgarg132:spring-kit:v0.2.0'`.
 
 ```java
 @Bean JwtCodec jwt(MyJwtProperties p) {

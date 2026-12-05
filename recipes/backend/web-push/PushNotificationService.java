@@ -1,7 +1,7 @@
 package recipes.webpush; // snapshot: adapt package + imports
 
-import com.fasterxml.jackson.core.JsonProcessingException;
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.core.JacksonException; // Boot 4 = Jackson 3 (unchecked)
+import tools.jackson.databind.ObjectMapper;
 import app.domain.access.PermissionLevel;
 import app.domain.access.WardAccessGrantRepository;
 import app.domain.admin.Admin;
@@ -93,7 +93,7 @@ public class PushNotificationService {
         String payload;
         try {
             payload = objectMapper.writeValueAsString(Map.of("title", title, "body", body, "url", "/access"));
-        } catch (JsonProcessingException e) {
+        } catch (JacksonException e) {
             log.warn("Failed to serialize push payload, skipping send", e);
             return;
         }
